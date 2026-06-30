@@ -1,7 +1,7 @@
 # SPARSH — Full Technical Document
 ## SAR-Physics-Aware Reconstructive Spectral Hybrid
 ### Bharatiya Antariksh Hackathon 2026 | Problem Statement 2
-### Team: [Your Team Name] | Leader: [Your Name]
+### Team: [Quantum Voyagers] | Leader: [Joydeep dutta]
 
 ---
 
